@@ -1,0 +1,17 @@
+name: VSCode Lab
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Print Message
+        run: echo "Running from VS Code"
